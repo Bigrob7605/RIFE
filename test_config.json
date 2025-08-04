@@ -1,0 +1,9 @@
+{
+  "random_seed": 42,
+  "test_parameters": {
+    "signal_amplitude": 1e-21,
+    "noise_level": 1e-20,
+    "duration": 3600,
+    "fs": 4096
+  }
+}
