@@ -1,5 +1,3 @@
-Update: Github has flagged my account for some reason. Not sure... But once they fix it. I will upload the tool created by killing this theory of mine... My loved RIFE... In public... To build what comes next!. Once they take the flag off my account. I will upload it.
-
 # 🚨 RIFE 28.0 RETRACTED – FALSIFIED BY BULLETPROOF PIPELINE ON REAL DATA 🚨
 
 RIP RIFE... =(
@@ -40,4 +38,5 @@ This repository is now **archived as a permanent, transparent record** of the fa
 
 
 *[Original README content continues below...]* 
+
 
